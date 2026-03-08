@@ -1,0 +1,1377 @@
+word,audio_file
+Ausbildung,Ausbildung.mp3
+Baustelle,Baustelle.mp3
+Berufsausbildung,Berufsausbildung.mp3
+Biografie,Biografie.mp3
+Erde,Erde.mp3
+Existenz,Existenz.mp3
+Fabrik,Fabrik.mp3
+Folge,Folge.mp3
+Geschichte,Geschichte.mp3
+Geschwister (=pl),Geschwister___pl_.mp3
+Goldmedaille,Goldmedaille.mp3
+Gründung,Gründung.mp3
+Mathematik,Mathematik.mp3
+Medizin,Medizin.mp3
+Öffnungszeit,Öffnungszeit.mp3
+Party,Party.mp3
+Politik,Politik.mp3
+Quelle,Quelle.mp3
+Radiomeldung,Radiomeldung.mp3
+Relativitätstheorie,Relativitätstheorie.mp3
+Sinfonie,Sinfonie.mp3
+Situation,Situation.mp3
+Stiftung,Stiftung.mp3
+Band,Band.mp3
+Bürger,Bürger.mp3
+Eintrittspreis,Eintrittspreis.mp3
+Erfolg,Erfolg.mp3
+Junge,Junge.mp3
+Kalender,Kalender.mp3
+Kursteilnehmer,Kursteilnehmer.mp3
+Lebenslauf,Lebenslauf.mp3
+Prinz,Prinz.mp3
+Punkt,Punkt.mp3
+Roman,Roman.mp3
+Schulabschluss,Schulabschluss.mp3
+Sieg,Sieg.mp3
+Stiefsohn,Stiefsohn.mp3
+Tod,Tod.mp3
+Todestag,Todestag.mp3
+Urgroßvater,Urgroßvater.mp3
+Abitur,Abitur.mp3
+Album,Album.mp3
+Dach,Dach.mp3
+Elternhaus,Elternhaus.mp3
+Fremdwort,Fremdwort.mp3
+Gegenteil,Gegenteil.mp3
+Genie,Genie.mp3
+Gerät,Gerät.mp3
+Jahrhundert,Jahrhundert.mp3
+Oberhaupt,Oberhaupt.mp3
+Studium -dien,Studium_-dien.mp3
+Thema,Thema.mp3
+Politikerin,Politikerin.mp3
+Sängerin,Sängerin.mp3
+Schauspielerin,Schauspielerin.mp3
+Mathematiker,Mathematiker.mp3
+Pianist,Pianist.mp3
+Berufserfahrung,Berufserfahrung.mp3
+Hütte,Hütte.mp3
+Kindheit,Kindheit.mp3
+Natur,Natur.mp3
+Schulbildung,Schulbildung.mp3
+Schwierigkeit,Schwierigkeit.mp3
+Spinne,Spinne.mp3
+Tradition,Tradition.mp3
+Wirtschaftswissenschaft,Wirtschaftswissenschaft.mp3
+Zivilisation,Zivilisation.mp3
+Blitz,Blitz.mp3
+Donner,Donner.mp3
+Dschungel,Dschungel.mp3
+Himmel,Himmel.mp3
+Regen,Regen.mp3
+Stein,Stein.mp3
+Weiße,Weiße.mp3
+Wurm,Wurm.mp3
+Internat,Internat.mp3
+Interview,Interview.mp3
+Leben,Leben.mp3
+Paradies,Paradies.mp3
+Ritual,Ritual.mp3
+anbieten,anbieten.mp3
+aufschreiben,aufschreiben.mp3
+aufwachsen,aufwachsen.mp3
+besichtigen,besichtigen.mp3
+betreten,betreten.mp3
+entwickeln (eine Theorie),entwickeln__eine_Theorie_.mp3
+erben,erben.mp3
+erforschen,erforschen.mp3
+erhalten,erhalten.mp3
+erlauben,erlauben.mp3
+fangen,fangen.mp3
+gründen,gründen.mp3
+herunterfallen,herunterfallen.mp3
+klettern,klettern.mp3
+moderieren,moderieren.mp3
+reden,reden.mp3
+regieren,regieren.mp3
+sammeln,sammeln.mp3
+sich interessieren,sich_interessieren.mp3
+sich langweilen,sich_langweilen.mp3
+sich treffen,sich_treffen.mp3
+sterben,sterben.mp3
+töten,töten.mp3
+tyrannisieren,tyrannisieren.mp3
+überlegen,überlegen.mp3
+verlassen,verlassen.mp3
+weglegen,weglegen.mp3
+zerstören,zerstören.mp3
+böse,böse.mp3
+engagiert,engagiert.mp3
+erfolgreich,erfolgreich.mp3
+genial,genial.mp3
+heimlich,heimlich.mp3
+heiß,heiß.mp3
+historisch,historisch.mp3
+politisch,politisch.mp3
+reflexiv,reflexiv.mp3
+schwer,schwer.mp3
+sparsam,sparsam.mp3
+tief,tief.mp3
+tot,tot.mp3
+weit,weit.mp3
+weltberühmt,weltberühmt.mp3
+draußen,draußen.mp3
+ebenfalls = auch,ebenfalls___auch.mp3
+früher,früher.mp3
+meist-,meist-.mp3
+momentan,momentan.mp3
+sogar,sogar.mp3
+beide,beide.mp3
+bis zu (+D),bis_zu___D_.mp3
+einige,einige.mp3
+sondern,sondern.mp3
+geboren am.../in…,geboren_am____in_.mp3
+Altstadt,Altstadt.mp3
+Anweisung,Anweisung.mp3
+Anzeige,Anzeige.mp3
+Brücke,Brücke.mp3
+Einzelperson,Einzelperson.mp3
+Gaststätte,Gaststätte.mp3
+Innenstadt,Innenstadt.mp3
+Mitte,Mitte.mp3
+Richtung,Richtung.mp3
+Sache,Sache.mp3
+Station,Station.mp3
+Suche,Suche.mp3
+Szene,Szene.mp3
+Bekannte,Bekannte.mp3
+Notfall,Notfall.mp3
+Plan,Plan.mp3
+Platz,Platz.mp3
+Spaziergang,Spaziergang.mp3
+Vogel,Vogel.mp3
+Chaos,Chaos.mp3
+Ehepaar,Ehepaar.mp3
+Internet,Internet.mp3
+Originalbild,Originalbild.mp3
+Schloss,Schloss.mp3
+Bank,Bank.mp3
+Busanbindung,Busanbindung.mp3
+Couch,Couch.mp3
+Dachwohnung,Dachwohnung.mp3
+Decke,Decke.mp3
+Duschkabine,Duschkabine.mp3
+Garage,Garage.mp3
+Garderobe,Garderobe.mp3
+Gastfamilie,Gastfamilie.mp3
+Haarbürste,Haarbürste.mp3
+Hausnummer,Hausnummer.mp3
+Heizung,Heizung.mp3
+Kommode,Kommode.mp3
+Lage,Lage.mp3
+Miete,Miete.mp3
+Seife,Seife.mp3
+Spülmaschine,Spülmaschine.mp3
+Unterkunft,Unterkunft.mp3
+Vase,Vase.mp3
+Wohngemeinschaft,Wohngemeinschaft.mp3
+Wohnküche,Wohnküche.mp3
+Wohnung,Wohnung.mp3
+Wohnungsanzeige,Wohnungsanzeige.mp3
+Zahnbürste,Zahnbürste.mp3
+Zahnpasta /ten,Zahnpasta__ten.mp3
+Blumentopf,Blumentopf.mp3
+Couchtisch,Couchtisch.mp3
+Flur,Flur.mp3
+Föhn,Föhn.mp3
+Gartenstuhl,Gartenstuhl.mp3
+Gartentisch,Gartentisch.mp3
+Haken,Haken.mp3
+Hocker,Hocker.mp3
+Keller,Keller.mp3
+Kleiderschrank,Kleiderschrank.mp3
+Lautsprecher,Lautsprecher.mp3
+Mitbewohner,Mitbewohner.mp3
+Nachmieter,Nachmieter.mp3
+Nachttisch,Nachttisch.mp3
+Rasierapparat,Rasierapparat.mp3
+Schirmständer,Schirmständer.mp3
+Schlüssel,Schlüssel.mp3
+Schminktisch,Schminktisch.mp3
+Schrank,Schrank.mp3
+Schreibtisch,Schreibtisch.mp3
+Schreibtischstuhl,Schreibtischstuhl.mp3
+Schuhschrank,Schuhschrank.mp3
+Sessel,Sessel.mp3
+Sonnenschirm,Sonnenschirm.mp3
+Spiegel,Spiegel.mp3
+Spiegelschrank,Spiegelschrank.mp3
+Vorhang,Vorhang.mp3
+Waschlappen,Waschlappen.mp3
+Zahnputzbecher,Zahnputzbecher.mp3
+/die Möbel (meist pl),_die_Möbel__meist_pl_.mp3
+Apartment,Apartment.mp3
+Badetuch,Badetuch.mp3
+Badezimmer,Badezimmer.mp3
+Handtuch,Handtuch.mp3
+Kissen,Kissen.mp3
+Schlafzimmer,Schlafzimmer.mp3
+Shampoo,Shampoo.mp3
+Sofa,Sofa.mp3
+Studentenwohnheim,Studentenwohnheim.mp3
+Toilettenpapier,Toilettenpapier.mp3
+Waschbecken,Waschbecken.mp3
+Wohnzimmer,Wohnzimmer.mp3
+Zuhause,Zuhause.mp3
+Anrede,Anrede.mp3
+Umgangssprache,Umgangssprache.mp3
+Anlass,Anlass.mp3
+Empfänger,Empfänger.mp3
+Gruß,Gruß.mp3
+anschauen,anschauen.mp3
+aufwachen,aufwachen.mp3
+begrüßen,begrüßen.mp3
+beschreiben,beschreiben.mp3
+betrachten,betrachten.mp3
+bügeln,bügeln.mp3
+einziehen,einziehen.mp3
+genießen,genießen.mp3
+gießen,gießen.mp3
+hängen**,hängen__.mp3
+meinen,meinen.mp3
+schnarchen,schnarchen.mp3
+setzen,setzen.mp3
+sich freuen,sich_freuen.mp3
+sorgen,sorgen.mp3
+stecken,stecken.mp3
+stellen,stellen.mp3
+umräumen,umräumen.mp3
+umstellen,umstellen.mp3
+vermieten,vermieten.mp3
+bequem,bequem.mp3
+direkt,direkt.mp3
+früh,früh.mp3
+günstig,günstig.mp3
+hoch,hoch.mp3
+möbliert,möbliert.mp3
+schriftlich,schriftlich.mp3
+sicher,sicher.mp3
+silbern,silbern.mp3
+dahinter,dahinter.mp3
+extra,extra.mp3
+hinten,hinten.mp3
+links,links.mp3
+runter,runter.mp3
+sofort,sofort.mp3
+vorne,vorne.mp3
+zurzeit,zurzeit.mp3
+an + A / D,an___A___D.mp3
+auf + A / D,auf___A___D.mp3
+hinter + A / D,hinter___A___D.mp3
+in + A / D,in___A___D.mp3
+neben + A / D,neben___A___D.mp3
+über + A / D,über___A___D.mp3
+unter + A / D,unter___A___D.mp3
+vor + A / D,vor___A___D.mp3
+zwischen + A / D,zwischen___A___D.mp3
+WG = die Wohngemeinschaft,WG___die_Wohngemeinschaft.mp3
+2-Zimmerwohnung gesucht,2-Zimmerwohnung_gesucht.mp3
+Alle Zimmer sind belegt!,Alle_Zimmer_sind_belegt_.mp3
+Das Buch gehört ins Regal.,Das_Buch_gehört_ins_Regal_.mp3
+einen Termin vereinbaren,einen_Termin_vereinbaren.mp3
+Ich bin sicher.,Ich_bin_sicher_.mp3
+im Hintergrund,im_Hintergrund.mp3
+im Vordergrund,im_Vordergrund.mp3
+in der Mitte,in_der_Mitte.mp3
+m² = Quadratmeter,m²___Quadratmeter.mp3
+Wir freuen uns,Wir_freuen_uns.mp3
+zu dritt,zu_dritt.mp3
+Attraktion,Attraktion.mp3
+Aussage,Aussage.mp3
+Badehose,Badehose.mp3
+Beschreibung,Beschreibung.mp3
+Breite,Breite.mp3
+Dicke,Dicke.mp3
+Filmgeschichte,Filmgeschichte.mp3
+Form,Form.mp3
+Gesellschaft,Gesellschaft.mp3
+Höhe,Höhe.mp3
+Kunst,Kunst.mp3
+Länge,Länge.mp3
+Lösung,Lösung.mp3
+Meldung,Meldung.mp3
+Mülltonne,Mülltonne.mp3
+Muttersprache,Muttersprache.mp3
+Nachricht,Nachricht.mp3
+Originalsprache,Originalsprache.mp3
+Prüfung,Prüfung.mp3
+Terrasse,Terrasse.mp3
+Tiefe,Tiefe.mp3
+Treppe,Treppe.mp3
+Wiese,Wiese.mp3
+Wolle,Wolle.mp3
+Zigarette,Zigarette.mp3
+Abfall,Abfall.mp3
+Abzug,Abzug.mp3
+Aufzug,Aufzug.mp3
+Automat,Automat.mp3
+cm = Zentimeter,cm___Zentimeter.mp3
+Dinosaurier,Dinosaurier.mp3
+Dom,Dom.mp3
+Durchmesser,Durchmesser.mp3
+Erwachsene,Erwachsene.mp3
+Gegenstand,Gegenstand.mp3
+Griff,Griff.mp3
+Grillplatz,Grillplatz.mp3
+Hinweis,Hinweis.mp3
+Jugendliche,Jugendliche.mp3
+Kandidat,Kandidat.mp3
+Knopf,Knopf.mp3
+Koffer,Koffer.mp3
+Kreis,Kreis.mp3
+Orang-Utan,Orang-Utan.mp3
+Platz (ä -e),Platz__ä_-e_.mp3
+Sieger,Sieger.mp3
+Stadtplan,Stadtplan.mp3
+Stoff,Stoff.mp3
+Teilnehmer,Teilnehmer.mp3
+Zuhörer,Zuhörer.mp3
+Gedächtnis,Gedächtnis.mp3
+Gefühl,Gefühl.mp3
+Holz,Holz.mp3
+Leder,Leder.mp3
+Material,Material.mp3
+Metall,Metall.mp3
+Plastik,Plastik.mp3
+Portemonnaie,Portemonnaie.mp3
+Porzellan,Porzellan.mp3
+Signal,Signal.mp3
+Stroh,Stroh.mp3
+Tal,Tal.mp3
+Team,Team.mp3
+Ufer,Ufer.mp3
+Wetter,Wetter.mp3
+Zelt,Zelt.mp3
+Ampel,Ampel.mp3
+Autobahn,Autobahn.mp3
+Brücke,Brücke.mp3
+Einzelfahrkarte,Einzelfahrkarte.mp3
+Fußgängerzone,Fußgängerzone.mp3
+Haltestelle,Haltestelle.mp3
+Höchstgeschwindigkeit,Höchstgeschwindigkeit.mp3
+Kreuzung,Kreuzung.mp3
+Linie,Linie.mp3
+RMV-Monatskarte,RMV-Monatskarte.mp3
+Rolltreppe,Rolltreppe.mp3
+Straßenbahn,Straßenbahn.mp3
+Verkehrsregel,Verkehrsregel.mp3
+Autofahrer,Autofahrer.mp3
+Bürgersteig,Bürgersteig.mp3
+Bus,Bus.mp3
+Fernwanderweg,Fernwanderweg.mp3
+Führerschein,Führerschein.mp3
+Fußgänger,Fußgänger.mp3
+Inline-Skater,Inline-Skater.mp3
+Jogger,Jogger.mp3
+Motorroller,Motorroller.mp3
+Parkplatz,Parkplatz.mp3
+Radfahrer,Radfahrer.mp3
+Radweg,Radweg.mp3
+Roller,Roller.mp3
+Spaziergänger,Spaziergänger.mp3
+Stau,Stau.mp3
+Uferweg,Uferweg.mp3
+Verkehrsteilnehmer,Verkehrsteilnehmer.mp3
+Wanderer,Wanderer.mp3
+Zebrastreifen,Zebrastreifen.mp3
+Zug / ICE / Schnellzug,Zug___ICE___Schnellzug.mp3
+Auto,Auto.mp3
+Fahrrad,Fahrrad.mp3
+Flugzeug,Flugzeug.mp3
+Gepäck,Gepäck.mp3
+Kraftfahrzeug,Kraftfahrzeug.mp3
+Moped,Moped.mp3
+Motorrad,Motorrad.mp3
+Parkhaus,Parkhaus.mp3
+Schiff,Schiff.mp3
+Verkehrsmittel,Verkehrsmittel.mp3
+Verkehrsschild,Verkehrsschild.mp3
+Bibliothek,Bibliothek.mp3
+Drogerie,Drogerie.mp3
+Eisdiele,Eisdiele.mp3
+Sparkasse,Sparkasse.mp3
+Briefkasten,Briefkasten.mp3
+Geldautomat,Geldautomat.mp3
+Kiosk,Kiosk.mp3
+Bremse,Bremse.mp3
+Handbremse,Handbremse.mp3
+Kupplung,Kupplung.mp3
+Motorhaube,Motorhaube.mp3
+Blinker,Blinker.mp3
+Gang,Gang.mp3
+Motor,Motor.mp3
+Reifen,Reifen.mp3
+Scheibenwischer,Scheibenwischer.mp3
+Scheinwerfer,Scheinwerfer.mp3
+Seitenspiegel,Seitenspiegel.mp3
+Sicherheitsgurt,Sicherheitsgurt.mp3
+Sitz,Sitz.mp3
+Abblendlicht,Abblendlicht.mp3
+Fernlicht,Fernlicht.mp3
+Gaspedal,Gaspedal.mp3
+Lenkrad,Lenkrad.mp3
+Rad,Rad.mp3
+Zündschloss,Zündschloss.mp3
+aufpassen,aufpassen.mp3
+beachten,beachten.mp3
+bearbeiten,bearbeiten.mp3
+bedecken,bedecken.mp3
+dauern,dauern.mp3
+drücken,drücken.mp3
+einfallen,einfallen.mp3
+ertönen,ertönen.mp3
+gelten,gelten.mp3
+nutzen,nutzen.mp3
+prüfen,prüfen.mp3
+sich fühlen,sich_fühlen.mp3
+transportieren,transportieren.mp3
+überqueren,überqueren.mp3
+umziehen,umziehen.mp3
+wiegen,wiegen.mp3
+anhalten,anhalten.mp3
+bremsen,bremsen.mp3
+gucken,gucken.mp3
+hupen,hupen.mp3
+parken,parken.mp3
+aggressiv,aggressiv.mp3
+aufgeregt,aufgeregt.mp3
+breit,breit.mp3
+dünn,dünn.mp3
+durstig,durstig.mp3
+eifersüchtig,eifersüchtig.mp3
+europäisch,europäisch.mp3
+faul,faul.mp3
+flach,flach.mp3
+gültig,gültig.mp3
+heutig,heutig.mp3
+hungrig,hungrig.mp3
+langsam,langsam.mp3
+leicht,leicht.mp3
+letzt-,letzt-.mp3
+mobil,mobil.mp3
+national,national.mp3
+nervös,nervös.mp3
+öffentlich,öffentlich.mp3
+prima,prima.mp3
+quer,quer.mp3
+riesig,riesig.mp3
+rund,rund.mp3
+südeuropäisch,südeuropäisch.mp3
+touristisch,touristisch.mp3
+unbekannt,unbekannt.mp3
+unfreundlich,unfreundlich.mp3
+ungefähr,ungefähr.mp3
+wütend,wütend.mp3
+darauf,darauf.mp3
+darin,darin.mp3
+geradeaus,geradeaus.mp3
+jederzeit,jederzeit.mp3
+unterwegs,unterwegs.mp3
+außer,außer.mp3
+dabei,dabei.mp3
+damit,damit.mp3
+davon,davon.mp3
+...mitten in ..,___mitten_in___.mp3
+Der Durchmesser beträgt…,Der_Durchmesser_beträgt_.mp3
+eine Aufgabe lösen,eine_Aufgabe_lösen.mp3
+eine Prüfung ablegen,eine_Prüfung_ablegen.mp3
+es geht los,es_geht_los.mp3
+Geld abheben,Geld_abheben.mp3
+Geld sparen,Geld_sparen.mp3
+gern geschehen,gern_geschehen.mp3
+Ich möchte lieber..,Ich_möchte_lieber__.mp3
+in der Nähe,in_der_Nähe.mp3
+passende Adjektive,passende_Adjektive.mp3
+"Redemittel, -",Redemittel__-.mp3
+zu Fuß,zu_Fuß.mp3
+den Motor abstellen,den_Motor_abstellen.mp3
+den Motor starten,den_Motor_starten.mp3
+den Sicherheitsgurt anlegen,den_Sicherheitsgurt_anlegen.mp3
+den Sitz einstellen,den_Sitz_einstellen.mp3
+den Spiegel einstellen,den_Spiegel_einstellen.mp3
+die Handbremse lösen,die_Handbremse_lösen.mp3
+die Handbremse ziehen,die_Handbremse_ziehen.mp3
+einen Gang einlegen,einen_Gang_einlegen.mp3
+Gas geben,Gas_geben.mp3
+in den 2. Gang schalten,in_den_2__Gang_schalten.mp3
+rechts oder links blinken,rechts_oder_links_blinken.mp3
+Deutschlandkarte,Deutschlandkarte.mp3
+Galerie,Galerie.mp3
+Heimat,Heimat.mp3
+Hilfe,Hilfe.mp3
+Insel,Insel.mp3
+Kuh,Kuh.mp3
+Kuhwiese,Kuhwiese.mp3
+Kultur,Kultur.mp3
+Lederhose,Lederhose.mp3
+Luft,Luft.mp3
+Maus,Maus.mp3
+Möwe,Möwe.mp3
+Notiz,Notiz.mp3
+Panne,Panne.mp3
+Region,Region.mp3
+Stimme,Stimme.mp3
+Stufe,Stufe.mp3
+Wäsche,Wäsche.mp3
+Wespe,Wespe.mp3
+Ziege,Ziege.mp3
+Bauer,Bauer.mp3
+Campingplatz,Campingplatz.mp3
+Einkaufsbummel,Einkaufsbummel.mp3
+Esstisch,Esstisch.mp3
+Geschäftspartner,Geschäftspartner.mp3
+Kilometer,Kilometer.mp3
+Klee,Klee.mp3
+Kreidefelsen,Kreidefelsen.mp3
+Leuchtturm,Leuchtturm.mp3
+Reiseführer,Reiseführer.mp3
+Rückweg,Rückweg.mp3
+Schluss,Schluss.mp3
+See,See.mp3
+Stock,Stock.mp3
+Strand,Strand.mp3
+Strandkorb,Strandkorb.mp3
+Wunsch,Wunsch.mp3
+Boot,Boot.mp3
+Denkmal,Denkmal.mp3
+Dirndl,Dirndl.mp3
+Dorf,Dorf.mp3
+Geheimnis,Geheimnis.mp3
+Grad,Grad.mp3
+Theater,Theater.mp3
+Unwetter,Unwetter.mp3
+Zimmermädchen,Zimmermädchen.mp3
+Briefmarke,Briefmarke.mp3
+Firma,Firma.mp3
+Fremdsprachensekretärin,Fremdsprachensekretärin.mp3
+Kollegin,Kollegin.mp3
+Liste,Liste.mp3
+Tastatur,Tastatur.mp3
+Anhang,Anhang.mp3
+Arbeitsplatz,Arbeitsplatz.mp3
+Bildschirm,Bildschirm.mp3
+Ordner,Ordner.mp3
+Rechner,Rechner.mp3
+Computerprogramm,Computerprogramm.mp3
+Dokument,Dokument.mp3
+Fax,Fax.mp3
+Faxgerät,Faxgerät.mp3
+Sekretariat,Sekretariat.mp3
+Hitze,Hitze.mp3
+Temperatur,Temperatur.mp3
+Wettervorhersage,Wettervorhersage.mp3
+Nebel,Nebel.mp3
+Norden,Norden.mp3
+Osten,Osten.mp3
+Süden,Süden.mp3
+Westen,Westen.mp3
+Wind,Wind.mp3
+Schnee,Schnee.mp3
+Gewitter,Gewitter.mp3
+Hundewetter,Hundewetter.mp3
+Thermometer,Thermometer.mp3
+abreisen,abreisen.mp3
+atmen,atmen.mp3
+aufbauen,aufbauen.mp3
+aufhören,aufhören.mp3
+ausleihen,ausleihen.mp3
+beißen,beißen.mp3
+erleben,erleben.mp3
+erreichen,erreichen.mp3
+fallen,fallen.mp3
+frieren,frieren.mp3
+halten,halten.mp3
+hinaufsteigen,hinaufsteigen.mp3
+hingehen,hingehen.mp3
+klingen,klingen.mp3
+mieten,mieten.mp3
+mitfahren,mitfahren.mp3
+schieben,schieben.mp3
+schwitzen,schwitzen.mp3
+shoppen,shoppen.mp3
+sinken,sinken.mp3
+stechen,stechen.mp3
+stehlen,stehlen.mp3
+untergehen,untergehen.mp3
+verlieren,verlieren.mp3
+verstecken,verstecken.mp3
+vorbeikommen,vorbeikommen.mp3
+wechseln,wechseln.mp3
+zelten,zelten.mp3
+anklicken,anklicken.mp3
+ausdrucken,ausdrucken.mp3
+einschalten,einschalten.mp3
+herunterladen,herunterladen.mp3
+laden (e.Programm laden),laden__e_Programm_laden_.mp3
+löschen,löschen.mp3
+sich kümmern,sich_kümmern.mp3
+speichern,speichern.mp3
+tippen,tippen.mp3
+übersetzen,übersetzen.mp3
+weiterleiten,weiterleiten.mp3
+blitzen,blitzen.mp3
+donnern,donnern.mp3
+schneien,schneien.mp3
+stürmen,stürmen.mp3
+wehen,wehen.mp3
+ähnlich,ähnlich.mp3
+ausländisch,ausländisch.mp3
+dumm,dumm.mp3
+frech,frech.mp3
+froh,froh.mp3
+geteilt,geteilt.mp3
+herrlich,herrlich.mp3
+höllisch,höllisch.mp3
+lokal,lokal.mp3
+möglich,möglich.mp3
+nass,nass.mp3
+schwierig,schwierig.mp3
+stark,stark.mp3
+stressig,stressig.mp3
+temporär,temporär.mp3
+verrückt,verrückt.mp3
+ehrlich,ehrlich.mp3
+bewölkt,bewölkt.mp3
+kühl,kühl.mp3
+neblig,neblig.mp3
+schwül,schwül.mp3
+sonnig,sonnig.mp3
+windig,windig.mp3
+wolkig,wolkig.mp3
+bloß = nur,bloß___nur.mp3
+drin,drin.mp3
+eigentlich,eigentlich.mp3
+genauso,genauso.mp3
+mehrmals,mehrmals.mp3
+meistens,meistens.mp3
+samstags,samstags.mp3
+total,total.mp3
+unbedingt,unbedingt.mp3
+wenigstens,wenigstens.mp3
+nachts,nachts.mp3
+anders,anders.mp3
+außerdem,außerdem.mp3
+weshalb,weshalb.mp3
+wieso?,wieso_.mp3
+bevor,bevor.mp3
+dass,dass.mp3
+obwohl,obwohl.mp3
+weil,weil.mp3
+(Ich bin) einverstanden!,_Ich_bin__einverstanden_.mp3
+ciao,ciao.mp3
+Zeit verbringen,Zeit_verbringen.mp3
+Arbeitslosigkeit,Arbeitslosigkeit.mp3
+Arbeitsmoral,Arbeitsmoral.mp3
+Armut,Armut.mp3
+Auswanderung,Auswanderung.mp3
+Berufschance,Berufschance.mp3
+Bevölkerung,Bevölkerung.mp3
+Bevölkerungszahl,Bevölkerungszahl.mp3
+Einwanderung,Einwanderung.mp3
+Entfernung,Entfernung.mp3
+Erklärung,Erklärung.mp3
+Gastronomie,Gastronomie.mp3
+Grafik,Grafik.mp3
+Gruppenentscheidung,Gruppenentscheidung.mp3
+Heimatstadt,Heimatstadt.mp3
+Integration,Integration.mp3
+Jobsuche,Jobsuche.mp3
+Kleinstadt,Kleinstadt.mp3
+Kriminalität,Kriminalität.mp3
+Krise,Krise.mp3
+Laune,Laune.mp3
+Lebensweise,Lebensweise.mp3
+Menge,Menge.mp3
+Mentalität,Mentalität.mp3
+Mischung,Mischung.mp3
+Regierung,Regierung.mp3
+Rente,Rente.mp3
+Steuer,Steuer.mp3
+Weiterbildung,Weiterbildung.mp3
+Zukunft,Zukunft.mp3
+Anteil,Anteil.mp3
+Auswanderer,Auswanderer.mp3
+Beginn,Beginn.mp3
+Diplomat,Diplomat.mp3
+Einwanderer,Einwanderer.mp3
+Einwohner,Einwohner.mp3
+Fortzug,Fortzug.mp3
+Gott,Gott.mp3
+Grund,Grund.mp3
+Interessierte,Interessierte.mp3
+Job,Job.mp3
+Kollege,Kollege.mp3
+Kommentar,Kommentar.mp3
+Kontakt,Kontakt.mp3
+Rentner,Rentner.mp3
+Ruhestand,Ruhestand.mp3
+Sand,Sand.mp3
+Schatten,Schatten.mp3
+Universitätsabschluss,Universitätsabschluss.mp3
+Abenteuer,Abenteuer.mp3
+Bundesamt,Bundesamt.mp3
+Drittel,Drittel.mp3
+Einkommen,Einkommen.mp3
+Gebäude,Gebäude.mp3
+Heimatland,Heimatland.mp3
+Interesse,Interesse.mp3
+Klima /ata (s),Klima__ata__s_.mp3
+Mitgliedsland,Mitgliedsland.mp3
+Motiv,Motiv.mp3
+Nachtleben,Nachtleben.mp3
+Reiseziel,Reiseziel.mp3
+Stichwort,Stichwort.mp3
+Verständnis,Verständnis.mp3
+Vierteljahrhundert,Vierteljahrhundert.mp3
+Ziel,Ziel.mp3
+Zielland,Zielland.mp3
+Zusammenleben,Zusammenleben.mp3
+auswandern,auswandern.mp3
+bellen,bellen.mp3
+beschließen,beschließen.mp3
+dazugehören,dazugehören.mp3
+diskutieren,diskutieren.mp3
+drängeln,drängeln.mp3
+fühlen,fühlen.mp3
+hassen,hassen.mp3
+heizen,heizen.mp3
+kündigen,kündigen.mp3
+leiten,leiten.mp3
+rausbringen,rausbringen.mp3
+schließen,schließen.mp3
+sich ändern,sich_ändern.mp3
+sich informieren,sich_informieren.mp3
+sich sorgen,sich_sorgen.mp3
+sich trennen,sich_trennen.mp3
+sich verlieben,sich_verlieben.mp3
+springen,springen.mp3
+verändern,verändern.mp3
+versuchen,versuchen.mp3
+wachsen,wachsen.mp3
+weggehen,weggehen.mp3
+zurückgehen,zurückgehen.mp3
+aktuell,aktuell.mp3
+allererste,allererste.mp3
+chaotisch,chaotisch.mp3
+charmant,charmant.mp3
+deutschsprachig,deutschsprachig.mp3
+eigen,eigen.mp3
+familienorientiert,familienorientiert.mp3
+finanziell,finanziell.mp3
+fremd,fremd.mp3
+gastfreundlich,gastfreundlich.mp3
+geduldig,geduldig.mp3
+gemeinsam,gemeinsam.mp3
+häufig,häufig.mp3
+hilfsbereit,hilfsbereit.mp3
+höflich,höflich.mp3
+knapp,knapp.mp3
+locker,locker.mp3
+männlich,männlich.mp3
+maximal,maximal.mp3
+normal,normal.mp3
+offen,offen.mp3
+persönlich,persönlich.mp3
+reisefreudig,reisefreudig.mp3
+spontan,spontan.mp3
+sportlich,sportlich.mp3
+üblich,üblich.mp3
+undiszipliniert,undiszipliniert.mp3
+unglücklich,unglücklich.mp3
+wahrscheinlich,wahrscheinlich.mp3
+wertvoll,wertvoll.mp3
+wirtschaftlich,wirtschaftlich.mp3
+außerhalb,außerhalb.mp3
+darum,darum.mp3
+irgendwie,irgendwie.mp3
+öfter,öfter.mp3
+seither,seither.mp3
+spätestens,spätestens.mp3
+dafür,dafür.mp3
+daran,daran.mp3
+wessen?,wessen_.mp3
+"Akiko findet es schade, ..",Akiko_findet_es_schade____.mp3
+an zweiter Stelle,an_zweiter_Stelle.mp3
+aus beruflichen Gründen,aus_beruflichen_Gründen.mp3
+ein geplantes Reiseziel,ein_geplantes_Reiseziel.mp3
+eine Erfahrung machen,eine_Erfahrung_machen.mp3
+etwas gut /schön.. finden,etwas_gut__schön___finden.mp3
+Glück haben,Glück_haben.mp3
+"Ich habe (keine) Lust, ..",Ich_habe__keine__Lust____.mp3
+im Moment,im_Moment.mp3
+im Vergleich,im_Vergleich.mp3
+jede Menge,jede_Menge.mp3
+Kontakte knüpfen,Kontakte_knüpfen.mp3
+pro und contra,pro_und_contra.mp3
+Creme,Creme.mp3
+Ehe,Ehe.mp3
+Ehescheidung,Ehescheidung.mp3
+Eifersucht,Eifersucht.mp3
+Eigenschaft,Eigenschaft.mp3
+Erdbeere,Erdbeere.mp3
+Figur,Figur.mp3
+Freundschaft,Freundschaft.mp3
+Geliebte,Geliebte.mp3
+Gesundheit,Gesundheit.mp3
+Liebe,Liebe.mp3
+Locke,Locke.mp3
+Mitternacht,Mitternacht.mp3
+Nichtraucherin,Nichtraucherin.mp3
+Note,Note.mp3
+Quizfrage,Quizfrage.mp3
+Ruhe,Ruhe.mp3
+Singlebörse,Singlebörse.mp3
+Taille,Taille.mp3
+Traumfrau,Traumfrau.mp3
+Treue,Treue.mp3
+Anwalt,Anwalt.mp3
+Ärger,Ärger.mp3
+Assistent,Assistent.mp3
+Bart,Bart.mp3
+Charakter,Charakter.mp3
+Haushalt,Haushalt.mp3
+Hochzeitsbrauch,Hochzeitsbrauch.mp3
+Honig,Honig.mp3
+Humor,Humor.mp3
+Ingenieur,Ingenieur.mp3
+Kater,Kater.mp3
+Kinderwunsch,Kinderwunsch.mp3
+Metzger,Metzger.mp3
+Nachteil,Nachteil.mp3
+Nichtraucher,Nichtraucher.mp3
+Ozean,Ozean.mp3
+Ratschlag,Ratschlag.mp3
+Single,Single.mp3
+Sonnenschein,Sonnenschein.mp3
+Sonnenschutzfaktor,Sonnenschutzfaktor.mp3
+Streit,Streit.mp3
+Tarif,Tarif.mp3
+Traum,Traum.mp3
+Traummann,Traummann.mp3
+Traumpartner,Traumpartner.mp3
+Tropfen,Tropfen.mp3
+Verstand,Verstand.mp3
+Vorteil,Vorteil.mp3
+Vorwurf,Vorwurf.mp3
+Ergebnis,Ergebnis.mp3
+Kinn,Kinn.mp3
+Quiz,Quiz.mp3
+Singleleben,Singleleben.mp3
+Sonnenbaden,Sonnenbaden.mp3
+Standesamt,Standesamt.mp3
+Verhalten,Verhalten.mp3
+Zeichen,Zeichen.mp3
+begründen,begründen.mp3
+bestehen,bestehen.mp3
+erkennen,erkennen.mp3
+fließen,fließen.mp3
+flirten,flirten.mp3
+herstellen,herstellen.mp3
+integrieren,integrieren.mp3
+los sein,los_sein.mp3
+sich amüsieren,sich_amüsieren.mp3
+sich erkälten,sich_erkälten.mp3
+sich leihen,sich_leihen.mp3
+sich melden,sich_melden.mp3
+sich verhalten,sich_verhalten.mp3
+symbolisieren,symbolisieren.mp3
+teilen,teilen.mp3
+verletzen,verletzen.mp3
+verpassen,verpassen.mp3
+weinen,weinen.mp3
+aktiv,aktiv.mp3
+bisherig,bisherig.mp3
+blaugrün,blaugrün.mp3
+blind,blind.mp3
+blond,blond.mp3
+einsam,einsam.mp3
+empfindlich,empfindlich.mp3
+gebildet,gebildet.mp3
+geliehen,geliehen.mp3
+hellblond,hellblond.mp3
+humorvoll,humorvoll.mp3
+ideal,ideal.mp3
+klug,klug.mp3
+kompliziert,kompliziert.mp3
+korrekt,korrekt.mp3
+lieb,lieb.mp3
+lockig,lockig.mp3
+modisch,modisch.mp3
+offiziell,offiziell.mp3
+pechschwarz,pechschwarz.mp3
+schlank,schlank.mp3
+schmal,schmal.mp3
+schwarzgrau,schwarzgrau.mp3
+spitz,spitz.mp3
+strahlend,strahlend.mp3
+stumm,stumm.mp3
+treu,treu.mp3
+unbequem,unbequem.mp3
+unzufrieden,unzufrieden.mp3
+halbtags,halbtags.mp3
+hierbei,hierbei.mp3
+nebenan,nebenan.mp3
+ob,ob.mp3
+trotzdem,trotzdem.mp3
+die Kohle (hier: Geld),die_Kohle__hier__Geld_.mp3
+am Ende,am_Ende.mp3
+An deiner Stelle würde ich..,An_deiner_Stelle_würde_ich__.mp3
+aus Leder,aus_Leder.mp3
+Da war gar nichts!,Da_war_gar_nichts_.mp3
+den Haushalt machen,den_Haushalt_machen.mp3
+die Regel brechen er bricht,die_Regel_brechen_er_bricht.mp3
+die Regel brechen,die_Regel_brechen.mp3
+Du spinnst!,Du_spinnst_.mp3
+einen Vorschlag machen,einen_Vorschlag_machen.mp3
+getrennt lebend,getrennt_lebend.mp3
+in jedem (auf jeden) Fall,in_jedem__auf_jeden__Fall.mp3
+Was ist los?,Was_ist_los_.mp3
+Änderung,Änderung.mp3
+Anreise,Anreise.mp3
+Armee,Armee.mp3
+Attacke,Attacke.mp3
+Bedeutung,Bedeutung.mp3
+Burg,Burg.mp3
+Diktatur,Diktatur.mp3
+Gegend,Gegend.mp3
+Gegenoffensive,Gegenoffensive.mp3
+Germanistik,Germanistik.mp3
+Großeltern (pl),Großeltern__pl_.mp3
+Hauptstadt,Hauptstadt.mp3
+Jugend,Jugend.mp3
+Kaiserkrönung,Kaiserkrönung.mp3
+Kasse,Kasse.mp3
+Kriegsverletzung,Kriegsverletzung.mp3
+Kugel,Kugel.mp3
+Leistung,Leistung.mp3
+Mauer,Mauer.mp3
+Messestadt,Messestadt.mp3
+Nation,Nation.mp3
+Partei,Partei.mp3
+Pistole,Pistole.mp3
+Prügelstrafe,Prügelstrafe.mp3
+Rede,Rede.mp3
+Reformation,Reformation.mp3
+Rekonstruktion,Rekonstruktion.mp3
+Schreinerei,Schreinerei.mp3
+Stadtmauer,Stadtmauer.mp3
+Statue,Statue.mp3
+Strafe,Strafe.mp3
+Unterstützung,Unterstützung.mp3
+Veränderung,Veränderung.mp3
+Verantwortung,Verantwortung.mp3
+Vergangenheit,Vergangenheit.mp3
+Verletzung,Verletzung.mp3
+Verlobung,Verlobung.mp3
+Vermutung,Vermutung.mp3
+Wirtschaft,Wirtschaft.mp3
+Auslöser,Auslöser.mp3
+Außenminister,Außenminister.mp3
+Baubeginn,Baubeginn.mp3
+Bundeskanzler,Bundeskanzler.mp3
+Dorfbewohner,Dorfbewohner.mp3
+Drogenabhängige,Drogenabhängige.mp3
+Feldzug,Feldzug.mp3
+Gastarbeiter,Gastarbeiter.mp3
+Getreidespeicher,Getreidespeicher.mp3
+Großvater,Großvater.mp3
+Handel,Handel.mp3
+Historiker,Historiker.mp3
+Hitlergruß,Hitlergruß.mp3
+Hof,Hof.mp3
+Intellektuelle,Intellektuelle.mp3
+Kaiser,Kaiser.mp3
+Kampf,Kampf.mp3
+König,König.mp3
+Krieg,Krieg.mp3
+Kriegsgefangene,Kriegsgefangene.mp3
+Kurfürst,Kurfürst.mp3
+Mitläufer,Mitläufer.mp3
+Nationalsozialismus,Nationalsozialismus.mp3
+Nationalsozialist,Nationalsozialist.mp3
+Oberbürgermeister,Oberbürgermeister.mp3
+Offiziersraum,Offiziersraum.mp3
+Respekt,Respekt.mp3
+Rest,Rest.mp3
+Richter,Richter.mp3
+Rundfunk,Rundfunk.mp3
+Soldat,Soldat.mp3
+Staat,Staat.mp3
+Standort,Standort.mp3
+Teil,Teil.mp3
+Unfall,Unfall.mp3
+Untergang,Untergang.mp3
+Uropa,Uropa.mp3
+Verlauf,Verlauf.mp3
+Weltkrieg,Weltkrieg.mp3
+Zwilling,Zwilling.mp3
+Autorenteam,Autorenteam.mp3
+Ereignis,Ereignis.mp3
+Experiment,Experiment.mp3
+Fräulein,Fräulein.mp3
+Fundstück,Fundstück.mp3
+Gerede,Gerede.mp3
+Gewehr,Gewehr.mp3
+Imperium/ien,Imperium_ien.mp3
+Kaiserreich,Kaiserreich.mp3
+Kastell,Kastell.mp3
+Kriegserlebnis,Kriegserlebnis.mp3
+Militär,Militär.mp3
+Mitglied,Mitglied.mp3
+Mittelalter,Mittelalter.mp3
+Nachkriegsdeutschland,Nachkriegsdeutschland.mp3
+Studienfach,Studienfach.mp3
+Wirtschaftswunder,Wirtschaftswunder.mp3
+Anti-Baby-Pille,Anti-Baby-Pille.mp3
+Bewegung,Bewegung.mp3
+Bürgerrechtsbewegung,Bürgerrechtsbewegung.mp3
+Demonstration,Demonstration.mp3
+Droge,Droge.mp3
+Generation,Generation.mp3
+Hippiebewegung,Hippiebewegung.mp3
+Hochschulreform,Hochschulreform.mp3
+Jugendrevolte,Jugendrevolte.mp3
+Kommune,Kommune.mp3
+Mitbestimmung,Mitbestimmung.mp3
+Ohrfeige,Ohrfeige.mp3
+Opposition,Opposition.mp3
+Ordnung,Ordnung.mp3
+Politologie,Politologie.mp3
+Reform,Reform.mp3
+Revolte,Revolte.mp3
+Revolution,Revolution.mp3
+Rockmusik,Rockmusik.mp3
+Aufklärung,Aufklärung.mp3
+Unabhängigkeit,Unabhängigkeit.mp3
+Unruhe,Unruhe.mp3
+Zivilbevölkerung,Zivilbevölkerung.mp3
+Aufstand,Aufstand.mp3
+Auszug,Auszug.mp3
+Demokrat,Demokrat.mp3
+Demonstrant,Demonstrant.mp3
+Führer,Führer.mp3
+Glaube,Glaube.mp3
+Hippie,Hippie.mp3
+Höhepunkt,Höhepunkt.mp3
+Hörsaal,Hörsaal.mp3
+Kolonialismus,Kolonialismus.mp3
+Kommunarde,Kommunarde.mp3
+Langhaarige,Langhaarige.mp3
+Minirock,Minirock.mp3
+Napalm-Angriff,Napalm-Angriff.mp3
+Professor,Professor.mp3
+Protest,Protest.mp3
+Rassismus,Rassismus.mp3
+Schwarze,Schwarze.mp3
+Slogan,Slogan.mp3
+Studentenprotest,Studentenprotest.mp3
+Festival,Festival.mp3
+Haschisch,Haschisch.mp3
+Parlament,Parlament.mp3
+Tabu,Tabu.mp3
+ändern,ändern.mp3
+ansprechen,ansprechen.mp3
+aufnehmen,aufnehmen.mp3
+auslösen,auslösen.mp3
+auswählen,auswählen.mp3
+bemerken,bemerken.mp3
+besetzen,besetzen.mp3
+besprechen,besprechen.mp3
+bestimmen,bestimmen.mp3
+blühen,blühen.mp3
+entlangfahren,entlangfahren.mp3
+entscheiden,entscheiden.mp3
+entstehen,entstehen.mp3
+erobern,erobern.mp3
+eröffnen,eröffnen.mp3
+erziehen,erziehen.mp3
+existieren,existieren.mp3
+formulieren,formulieren.mp3
+gelten,gelten.mp3
+gestehen,gestehen.mp3
+grüßen,grüßen.mp3
+herrschen,herrschen.mp3
+kapitulieren,kapitulieren.mp3
+mitbekommen,mitbekommen.mp3
+praktizieren,praktizieren.mp3
+protestieren,protestieren.mp3
+rekonstruieren,rekonstruieren.mp3
+sich anpassen,sich_anpassen.mp3
+sich beruhigen,sich_beruhigen.mp3
+sich durchsetzen,sich_durchsetzen.mp3
+sich unterhalten,sich_unterhalten.mp3
+teilnehmen,teilnehmen.mp3
+treffen,treffen.mp3
+überleben,überleben.mp3
+verlangen,verlangen.mp3
+vertreiben,vertreiben.mp3
+verwandeln,verwandeln.mp3
+verwenden,verwenden.mp3
+wagen,wagen.mp3
+zerfallen,zerfallen.mp3
+aufklären,aufklären.mp3
+demonstrieren,demonstrieren.mp3
+erschießen,erschießen.mp3
+fordern,fordern.mp3
+führen,führen.mp3
+kämpfen,kämpfen.mp3
+bestimmt,bestimmt.mp3
+damalig,damalig.mp3
+einzig,einzig.mp3
+freiwillig,freiwillig.mp3
+gekleidet,gekleidet.mp3
+germanisch,germanisch.mp3
+gesellschaftlich,gesellschaftlich.mp3
+getrennt,getrennt.mp3
+heftig,heftig.mp3
+heilig,heilig.mp3
+informativ,informativ.mp3
+mittelalterlich,mittelalterlich.mp3
+musikalisch,musikalisch.mp3
+römisch,römisch.mp3
+schüchtern,schüchtern.mp3
+selbstständig,selbstständig.mp3
+sexuell,sexuell.mp3
+vorläufig,vorläufig.mp3
+weltweit,weltweit.mp3
+wild,wild.mp3
+alleinerziehend,alleinerziehend.mp3
+autoritär,autoritär.mp3
+demokratisch,demokratisch.mp3
+konservativ,konservativ.mp3
+kritisch,kritisch.mp3
+kurzhaarig,kurzhaarig.mp3
+volljährig,volljährig.mp3
+bisher,bisher.mp3
+dagegen,dagegen.mp3
+damals,damals.mp3
+darüber,darüber.mp3
+etwa,etwa.mp3
+schließlich,schließlich.mp3
+sowieso,sowieso.mp3
+völlig,völlig.mp3
+vorher,vorher.mp3
+in der Nähe,in_der_Nähe.mp3
+(k)eine Ahnung haben,_k_eine_Ahnung_haben.mp3
+bis dahin,bis_dahin.mp3
+Den kenne ich gar nicht.,Den_kenne_ich_gar_nicht_.mp3
+ein normales Leben führen,ein_normales_Leben_führen.mp3
+eine Frage stellen,eine_Frage_stellen.mp3
+geschafft haben,geschafft_haben.mp3
+glatt rasiert,glatt_rasiert.mp3
+Regeln einhalten,Regeln_einhalten.mp3
+sich einig sein,sich_einig_sein.mp3
+so genannt,so_genannt.mp3
+verlobt,verlobt.mp3
+Agrarwissenschaft,Agrarwissenschaft.mp3
+Anekdote,Anekdote.mp3
+Ausnahme,Ausnahme.mp3
+Bisswunde,Bisswunde.mp3
+Bürste,Bürste.mp3
+Erlaubnis,Erlaubnis.mp3
+Erzählung,Erzählung.mp3
+Fahrstunde,Fahrstunde.mp3
+Feuerwehr,Feuerwehr.mp3
+Finanzkrise,Finanzkrise.mp3
+Freude,Freude.mp3
+Großmutter,Großmutter.mp3
+Hälfte,Hälfte.mp3
+Höhle,Höhle.mp3
+Karte,Karte.mp3
+Kerze,Kerze.mp3
+Kiste,Kiste.mp3
+Landkarte,Landkarte.mp3
+Leckerei,Leckerei.mp3
+Mahlzeit,Mahlzeit.mp3
+Mittagspause,Mittagspause.mp3
+Oberseite,Oberseite.mp3
+Operation,Operation.mp3
+Polizei,Polizei.mp3
+Schere,Schere.mp3
+Tagesschau,Tagesschau.mp3
+Tour,Tour.mp3
+Trage,Trage.mp3
+Versteigerung,Versteigerung.mp3
+Absender,Absender.mp3
+Bauernhof,Bauernhof.mp3
+Briefumschlag,Briefumschlag.mp3
+Deutschunterricht,Deutschunterricht.mp3
+Empfang,Empfang.mp3
+Geiz,Geiz.mp3
+Gewinn,Gewinn.mp3
+Hofladen,Hofladen.mp3
+Kinofilm,Kinofilm.mp3
+Krankenwagen,Krankenwagen.mp3
+Laden,Laden.mp3
+Lärm,Lärm.mp3
+Notarzt,Notarzt.mp3
+Notruf,Notruf.mp3
+Porzellanladen,Porzellanladen.mp3
+Rettungsdienst,Rettungsdienst.mp3
+Sanitäter,Sanitäter.mp3
+Schreck,Schreck.mp3
+Schutz,Schutz.mp3
+Titel,Titel.mp3
+Unterschied,Unterschied.mp3
+Vegetarier,Vegetarier.mp3
+Blut,Blut.mp3
+Feld,Feld.mp3
+Fundbüro,Fundbüro.mp3
+Herz,Herz.mp3
+Kosmetikprodukt,Kosmetikprodukt.mp3
+Loch,Loch.mp3
+Ordnungsamt,Ordnungsamt.mp3
+Praktikum,Praktikum.mp3
+Spielzeug,Spielzeug.mp3
+Sprichwort,Sprichwort.mp3
+Eule,Eule.mp3
+Haut,Haut.mp3
+Henne,Henne.mp3
+Melkanlage (n),Melkanlage__n_.mp3
+Mücke,Mücke.mp3
+Ratte,Ratte.mp3
+Sau,Sau.mp3
+Schildkröte,Schildkröte.mp3
+Schuppe,Schuppe.mp3
+Taube,Taube.mp3
+Vogelspinne,Vogelspinne.mp3
+Weide,Weide.mp3
+Frosch,Frosch.mp3
+Fuchs,Fuchs.mp3
+Gaul,Gaul.mp3
+Gorilla,Gorilla.mp3
+Hamster,Hamster.mp3
+Hase,Hase.mp3
+Papagei,Papagei.mp3
+Pelz,Pelz.mp3
+Pfau,Pfau.mp3
+Pfeilgiftfrosch,Pfeilgiftfrosch.mp3
+Pinguin,Pinguin.mp3
+Schimpanse,Schimpanse.mp3
+Schnabel,Schnabel.mp3
+Schweif,Schweif.mp3
+Spatz,Spatz.mp3
+Stall,Stall.mp3
+Tierversuch,Tierversuch.mp3
+Tiger,Tiger.mp3
+Chamäleon,Chamäleon.mp3
+Chinchilla,Chinchilla.mp3
+Fell,Fell.mp3
+Ferkel,Ferkel.mp3
+Futter,Futter.mp3
+Hängebauchschwein,Hängebauchschwein.mp3
+Haustier,Haustier.mp3
+Huhn,Huhn.mp3
+Kaninchen,Kaninchen.mp3
+Krokodil,Krokodil.mp3
+Lieblingstier,Lieblingstier.mp3
+Maul,Maul.mp3
+Meerschweinchen,Meerschweinchen.mp3
+Nagetier,Nagetier.mp3
+Nashorn,Nashorn.mp3
+Schaf,Schaf.mp3
+Schwein,Schwein.mp3
+Spatzenhirn,Spatzenhirn.mp3
+Tierheim,Tierheim.mp3
+anmelden,anmelden.mp3
+anzünden,anzünden.mp3
+ausmisten,ausmisten.mp3
+ausschneiden,ausschneiden.mp3
+behalten,behalten.mp3
+benötigen,benötigen.mp3
+beobachten,beobachten.mp3
+besorgen,besorgen.mp3
+binden,binden.mp3
+bitten,bitten.mp3
+bluten,bluten.mp3
+da sein,da_sein.mp3
+drehen,drehen.mp3
+einsammeln,einsammeln.mp3
+entgegnen,entgegnen.mp3
+feststellen,feststellen.mp3
+flehen,flehen.mp3
+füttern,füttern.mp3
+gebrauchen,gebrauchen.mp3
+herkommen,herkommen.mp3
+klopfen,klopfen.mp3
+melken,melken.mp3
+nennen,nennen.mp3
+planen,planen.mp3
+rauskommen,rauskommen.mp3
+riechen,riechen.mp3
+säubern,säubern.mp3
+schreien,schreien.mp3
+sich bewegen,sich_bewegen.mp3
+sich bücken,sich_bücken.mp3
+sich hinlegen,sich_hinlegen.mp3
+sich hinstellen,sich_hinstellen.mp3
+sich legen,sich_legen.mp3
+sichern,sichern.mp3
+stillhalten,stillhalten.mp3
+umfallen,umfallen.mp3
+verbinden,verbinden.mp3
+vermuten,vermuten.mp3
+versorgen,versorgen.mp3
+wegjagen,wegjagen.mp3
+winken,winken.mp3
+ziehen,ziehen.mp3
+zurückkehren,zurückkehren.mp3
+zusammenbinden,zusammenbinden.mp3
+brüllen,brüllen.mp3
+fressen,fressen.mp3
+grunzen,grunzen.mp3
+hoppeln,hoppeln.mp3
+krabbeln,krabbeln.mp3
+kriechen,kriechen.mp3
+miauen,miauen.mp3
+muhen,muhen.mp3
+quaken,quaken.mp3
+saufen,saufen.mp3
+wiehern,wiehern.mp3
+zwitschern,zwitschern.mp3
+angenehm,angenehm.mp3
+anstrengend,anstrengend.mp3
+beschäftigt,beschäftigt.mp3
+durchschnittlich,durchschnittlich.mp3
+erwachsen,erwachsen.mp3
+familiär,familiär.mp3
+fett,fett.mp3
+geschenkt,geschenkt.mp3
+indirekt,indirekt.mp3
+intelligent,intelligent.mp3
+kraftvoll,kraftvoll.mp3
+neugierig,neugierig.mp3
+nützlich,nützlich.mp3
+ungewöhnlich,ungewöhnlich.mp3
+unhöflich,unhöflich.mp3
+unnötig,unnötig.mp3
+verbunden(er Hand),verbunden_er_Hand_.mp3
+hierher,hierher.mp3
+wozu?,wozu_.mp3
+wohl,wohl.mp3
+trotz + G,trotz___G.mp3
+während + G,während___G.mp3
+wegen + G,wegen___G.mp3
+Angst haben vor +D,Angst_haben_vor__D.mp3
+den Schnabel/das Maul halten,den_Schnabel_das_Maul_halten.mp3
+Die Operation verläuft gut.,Die_Operation_verläuft_gut_.mp3
+die praktische Seite,die_praktische_Seite.mp3
+ein Tier halten,ein_Tier_halten.mp3
+eine Prüfung bestehen,eine_Prüfung_bestehen.mp3
+hin und her,hin_und_her.mp3
+nach einer Weile,nach_einer_Weile.mp3
+ohnmächtig umfallen,ohnmächtig_umfallen.mp3
+verrückt sein,verrückt_sein.mp3
+Vorsicht!,Vorsicht_.mp3

@@ -1,0 +1,1432 @@
+word,frequency_score
+Ausbildung,4.99
+Baustelle,4.04
+Berufsausbildung,3.63
+Biografie,3.7
+Bundeshauptstadt,3.07
+Erde,4.9
+Existenz,4.36
+Fabrik,4.18
+Folge,5.24
+Geschichte,5.45
+Geschwister (=pl),3.52
+Gewohnheit,3.65
+Goldmedaille,3.47
+Gründung,4.43
+Kunstgeschichte,3.55
+Mathematik,4.32
+Medizin,4.56
+Naturkunde,2.94
+Öffnungszeit,2.47
+Ordinalzahl,1.47
+Party,4.8
+Politik,5.24
+Quelle,4.83
+Radiomeldung,1.12
+Relativitätstheorie,3.06
+Sinfonie,3.39
+Situation,5.01
+Sonate,3.27
+Stiftung,4.67
+Band,5.06
+Attentäter,3.73
+Bürger,4.97
+Cent,4.37
+Deutsche,5.57
+Eintrittspreis,2.7
+Engländer,4.1
+Erfolg,5.17
+Junge,5.31
+Kalender,4.16
+Kursteilnehmer,2.74
+Lebenslauf,4.0
+Luftballon,2.99
+Nobelpreis,3.46
+Prinz,4.44
+Punkt,5.0
+Roman,4.66
+Schulabschluss,3.57
+Sieg,4.9
+Stiefsohn,2.81
+Tod,5.16
+Todestag,3.48
+Tonträger -,3.0
+Urgroßvater,3.17
+Abitur,4.22
+Album,4.75
+Dach,4.57
+Elternhaus,3.64
+Fremdwort,3.08
+Gegenteil,4.59
+Genie,3.93
+Gerät,4.6
+Gerüst,3.38
+Jahrhundert,4.82
+Märchen,4.24
+Naturkundemuseum,2.7
+Oberhaupt,3.44
+Raumschiff,3.59
+Sprachtandem,0.0
+Studium -dien,2.81
+Thema,5.36
+Physikerin,2.61
+Politikerin,3.8
+Sängerin,4.12
+Schauspielerin,4.22
+Bischof,4.35
+Hochschullehrer,3.01
+Komponist,3.79
+Märchensammler,1.41
+Mathematiker,3.57
+Physiker,3.74
+Pianist,3.48
+Priester,4.34
+Berufserfahrung,3.57
+Hotelmanagerin,1.41
+Hütte,4.22
+Kindheit,4.35
+Marktforscherin,0.0
+Natur,4.94
+Schulbildung,3.36
+Schwierigkeit,3.65
+Spinne,3.63
+Tradition,4.63
+Wirtschaftswissenschaft,2.88
+Zivilisation,3.88
+Blitz,3.98
+Donner,3.57
+Dschungel,3.83
+Himmel,4.82
+Käfer,3.8
+Missionar,3.11
+Moskito,2.44
+Regen,4.63
+Sprachforscher,2.48
+Sprachwissenschaftler,2.65
+Stamm,4.11
+Stein,4.66
+Weiße,4.69
+Wurm,3.73
+Bogenschießen,3.23
+Internat,3.62
+Interview,4.76
+Leben,5.86
+Paradies,4.1
+Ritual,3.67
+anbieten,4.44
+aufschreiben,3.38
+aufwachsen,3.5
+besichtigen,3.66
+betreten,4.2
+entwickeln (eine Theorie),4.32
+erben,4.07
+erforschen,3.72
+erhalten,5.31
+erlauben,4.35
+fangen,4.26
+gründen,4.9
+herunterfallen,2.47
+klettern,3.87
+moderieren,3.32
+reden,5.14
+regieren,3.93
+sammeln,4.47
+sich betrinken,3.16
+sich interessieren,4.45
+sich langweilen,3.34
+sich treffen,5.24
+sterben,4.81
+töten,4.43
+tyrannisieren,2.22
+überlegen,4.54
+verlassen,4.95
+weglegen,2.6
+zerstören,4.29
+böse,4.74
+britisch,3.3
+elektrisch,3.73
+engagiert,4.18
+erfolgreich,4.87
+geizig,3.17
+genial,4.15
+heimlich,4.14
+heiß,4.61
+historisch,4.26
+international,4.68
+katholisch,3.65
+politisch,4.61
+reflexiv,2.38
+schwer,5.29
+sparsam,3.54
+tief,4.82
+tot,4.75
+weit,5.4
+weltberühmt,2.87
+westlich,3.96
+draußen,4.82
+ebenfalls = auch,5.31
+früher,5.22
+meist-,5.15
+momentan,4.58
+sogar,5.52
+beide,5.38
+bis zu (+D),5.53
+einige,5.54
+sondern,5.77
+geboren am.../in…,4.8
+Altstadt,4.25
+Anweisung,3.85
+Anzeige,4.56
+Brücke,4.61
+Einzelperson,2.88
+Gaststätte,3.63
+Innenstadt,4.38
+Katzenallergie,1.44
+Mitte,5.12
+Pinnwand,2.9
+Richtung,5.23
+Sache,5.24
+Station,4.47
+Suche,5.1
+Szene,4.76
+Umgebung,4.78
+Bekannte,4.66
+Notfall,4.08
+Plan,4.87
+Platz,5.46
+Spaziergang,3.98
+Vogel,4.45
+Chaos,4.35
+Deutschbuch,2.48
+Ehepaar,3.87
+Internet,5.23
+Originalbild,2.12
+Schloss,4.84
+Badewanne,3.83
+Bank,4.91
+Busanbindung,1.95
+Couch,4.04
+Dachwohnung,2.37
+Decke,4.36
+Duschkabine,1.97
+Garage,4.05
+Garderobe,3.53
+Gastfamilie,2.79
+Haarbürste,2.33
+Hausnummer,3.45
+Heizung,4.01
+Jugendherberge,3.21
+Kaltmiete,2.58
+Kommode,3.21
+Lage,5.17
+Miete,4.35
+Mitwohnzentrale,0.0
+Nebenkosten (pl),3.18
+Seife,3.67
+Sonnenliege,2.0
+Spülmaschine,3.28
+Stereoanlage,2.83
+Unterkunft,4.05
+Vase,3.41
+Wohngemeinschaft,2.99
+Wohnküche,2.37
+Wohnung,5.08
+Wohnungsanzeige,1.09
+Zahnbürste,3.43
+Zahnpasta /ten,3.23
+Bettvorleger,2.08
+Blumentopf,3.03
+Couchtisch,2.84
+Eingang,4.4
+Fernsehapparat,2.16
+Flur,4.04
+Föhn,3.1
+Gartenstuhl,2.36
+Gartentisch,2.34
+Haken,4.02
+Hocker,3.42
+Keller,4.58
+Kleiderschrank,3.45
+Lautsprecher,3.91
+Mitbewohner,3.73
+Nachmieter,2.73
+Nachttisch,3.03
+Rasierapparat,2.12
+Schirmständer,1.75
+Schlüssel,4.42
+Schminktisch,2.13
+Schrank,4.14
+Schreibtisch,4.18
+Schreibtischstuhl,2.4
+Schuhschrank,2.39
+Sessel,3.76
+Sonnenschirm,2.94
+Spiegel,4.74
+Spiegelschrank,2.08
+Vorhang,3.82
+Waschlappen,3.06
+Zahnputzbecher,1.69
+/die Möbel (meist pl),3.51
+Apartment,3.68
+Badetuch,2.29
+Badezimmer,3.9
+Handtuch,3.75
+Kissen,3.95
+Schlafzimmer,4.19
+Shampoo,3.43
+Sofa,4.15
+Studentenwohnheim,2.92
+Toilettenpapier,3.19
+Waschbecken,3.41
+Wohnzimmer,4.2
+Zuhause,4.77
+Anrede,3.34
+Umgangssprache,3.27
+Anlass,4.57
+Empfänger,4.13
+Gruß,4.03
+anschauen,4.44
+aufwachen,3.92
+begrüßen,4.24
+beschreiben,4.33
+betrachten,4.41
+bügeln,3.31
+einziehen,3.85
+genießen,4.61
+gießen,4.16
+hängen**,4.6
+meinen,5.52
+schnarchen,3.42
+setzen,5.1
+sich freuen,4.91
+sorgen,5.07
+stecken,4.55
+stellen,5.38
+umräumen,2.04
+umstellen,3.55
+vermieten,3.73
+bequem,4.22
+direkt,5.34
+früh,4.91
+günstig,4.44
+hoch,5.28
+möbliert,2.6
+schriftlich,4.08
+sicher,5.54
+silbern,2.85
+dahinter,4.45
+extra,4.68
+hinten,4.79
+links,5.1
+runter,4.64
+sofort,5.31
+vorne,4.73
+zurzeit,4.25
+an + A / D,5.39
+auf + A / D,5.39
+hinter + A / D,5.06
+in + A / D,5.4
+neben + A / D,5.14
+über + A / D,5.37
+unter + A / D,5.33
+vor + A / D,5.36
+zwischen + A / D,5.27
+WG = die Wohngemeinschaft,2.96
+2-Zimmerwohnung gesucht,2.69
+Alle Zimmer sind belegt!,4.34
+Das Buch gehört ins Regal.,3.84
+einen Termin vereinbaren,3.74
+Ich bin sicher.,5.42
+im Hintergrund,4.85
+im Vordergrund,4.31
+in der Mitte,5.11
+m² = Quadratmeter,3.82
+Wir freuen uns,4.88
+zu dritt,3.67
+Attraktion,3.44
+Aussage,4.68
+Badehose,3.19
+Beschreibung,4.6
+Breite,4.64
+Dicke,4.43
+Filmgeschichte,2.93
+Form,5.2
+Gesellschaft,5.28
+Höhe,5.08
+Kunst,5.07
+Länge,4.64
+Lösung,5.02
+Meldung,4.27
+Mülltonne,3.32
+Muttersprache,3.76
+Nachricht,4.8
+Originalsprache,2.67
+Prüfung,4.63
+Terrasse,3.91
+Tiefe,4.5
+Treppe,4.19
+Wiese,4.08
+Wolle,4.5
+Zigarette,3.94
+Abfall,3.9
+Abzug,4.02
+Aufzug,3.85
+Automat,3.32
+cm = Zentimeter,4.14
+Dinosaurier,3.57
+Dom,4.18
+Durchmesser,4.25
+Erwachsene,4.41
+Gegenstand,4.18
+Griff,4.54
+Grillplatz,2.64
+Hinweis,4.65
+Jugendliche,4.59
+Kandidat,4.14
+Knopf,4.0
+Koffer,4.19
+Kreis,5.0
+Orang-Utan,2.57
+Platz (ä -e),3.82
+Sieger,4.49
+Stadtplan,3.2
+Stoff,4.45
+Teilnehmer,4.82
+Zuhörer,3.79
+Gedächtnis,4.13
+Gefühl,5.05
+Holz,4.64
+Leder,4.1
+Material,4.7
+Metall,4.24
+Plastik,4.05
+Portemonnaie,3.51
+Porzellan,3.65
+Signal,4.3
+Stroh,3.74
+Tal,4.23
+Team,5.23
+Ufer,4.22
+Wetter,4.76
+Zelt,4.04
+Ampel,3.97
+Autobahn,4.43
+Brücke,4.61
+Einzelfahrkarte,1.55
+Fußgängerzone,3.62
+Haltestelle,3.99
+Höchstgeschwindigkeit,3.49
+Kreuzung,4.0
+Linie,4.94
+RMV-Monatskarte,2.39
+Rolltreppe,3.07
+Straßenbahn,3.92
+Verkehrsregel,1.47
+Autofahrer,4.23
+Bürgersteig,3.32
+Bus,4.72
+Fernwanderweg,2.08
+Führerschein,4.19
+Fußgänger,3.93
+Inline-Skater,2.79
+Jogger,3.05
+Motorroller,2.94
+Parkplatz,4.29
+Radfahrer,4.19
+Radweg,3.93
+Roller,3.89
+Spaziergänger,3.02
+Stau,3.95
+Uferweg,2.18
+Verkehrsteilnehmer,3.53
+Wanderer,3.78
+Zebrastreifen,3.12
+Zug / ICE / Schnellzug,2.69
+Auto,5.3
+Fahrrad,4.48
+Flugzeug,4.46
+Gepäck,4.07
+Kraftfahrzeug,2.96
+Moped,3.33
+Motorrad,4.2
+Parkhaus,3.65
+Schiff,4.67
+Verkehrsmittel,3.66
+Verkehrsschild,2.32
+Bibliothek,4.4
+Drogerie,3.26
+Eisdiele,3.06
+Sparkasse,4.09
+Briefkasten,3.76
+Geldautomat,2.77
+Kiosk,3.66
+Bremse,3.69
+Handbremse,3.03
+Kupplung,3.3
+Motorhaube,3.36
+Blinker,3.17
+Gang,4.6
+Motor,4.47
+Reifen,4.33
+Scheibenwischer,3.02
+Scheinwerfer,3.59
+Seitenspiegel,2.41
+Sicherheitsgurt,2.63
+Sitz,4.59
+Abblendlicht,2.38
+Fernlicht,2.61
+Gaspedal,2.99
+Lenkrad,3.57
+Rad,4.42
+Zündschloss,2.47
+aufpassen,4.15
+beachten,4.28
+bearbeiten,3.96
+bedecken,3.38
+dauern,4.45
+drücken,4.45
+einfallen,4.06
+ertönen,2.98
+gelten,4.8
+nutzen,5.03
+prüfen,4.47
+sich fühlen,4.82
+transportieren,3.84
+überqueren,3.7
+umziehen,3.83
+wiegen,3.71
+anhalten,3.86
+bremsen,4.04
+gucken,4.48
+hupen,3.29
+parken,3.97
+aggressiv,4.0
+aufgeregt,4.21
+breit,4.55
+dünn,4.09
+durstig,3.06
+eifersüchtig,3.59
+europäisch,3.38
+faul,4.1
+flach,4.1
+gültig,4.05
+heutig,1.9
+hungrig,3.77
+langsam,5.06
+leicht,5.24
+letzt-,3.58
+mobil,4.05
+national,4.29
+nervös,4.06
+öffentlich,4.72
+prima,4.2
+quer,4.28
+riesig,4.04
+rund,5.27
+südeuropäisch,1.06
+touristisch,3.13
+unbekannt,4.29
+unfreundlich,3.41
+ungefähr,4.7
+wütend,4.17
+darauf,5.52
+darin,5.0
+geradeaus,3.57
+jederzeit,4.42
+unterwegs,4.98
+außer,5.15
+dabei,5.8
+damit,5.96
+davon,5.58
+...mitten in ..,4.67
+Der Durchmesser beträgt…,4.12
+eine Aufgabe lösen,4.45
+eine Prüfung ablegen,3.77
+es geht los,5.18
+Geld abheben,3.66
+Geld sparen,4.6
+gern geschehen,4.61
+Ich möchte lieber..,5.09
+in der Nähe,5.03
+passende Adjektive,3.04
+"Redemittel, -",1.4
+zu Fuß,4.81
+den Motor abstellen,3.63
+den Motor starten,4.24
+den Sicherheitsgurt anlegen,2.62
+den Sitz einstellen,4.14
+den Spiegel einstellen,4.19
+die Handbremse lösen,3.02
+die Handbremse ziehen,3.03
+einen Gang einlegen,3.67
+Gas geben,4.49
+in den 2. Gang schalten,3.92
+rechts oder links blinken,3.2
+Deutschlandkarte,2.31
+Galerie,4.34
+Heimat,4.73
+Hilfe,5.24
+Insel,4.77
+Kuh,4.04
+Kuhwiese,1.22
+Kultur,5.02
+Lederhose,3.03
+Luft,5.02
+Maus,4.22
+Möwe,3.04
+Notiz,3.65
+Panne,3.56
+Region,5.01
+Stimme,5.02
+Stufe,4.44
+Wäsche,4.04
+Wespe,3.03
+Ziege,3.52
+Bauer,4.43
+Campingplatz,3.52
+Einkaufsbummel,2.6
+Esstisch,3.22
+Geschäftspartner,3.47
+Kilometer,4.81
+Klee,3.43
+Kreidefelsen,2.12
+Leuchtturm,3.56
+Reiseführer,3.47
+Rückweg,3.67
+Schluss,4.92
+See,4.8
+Stock,4.34
+Strand,4.44
+Strandkorb,2.58
+Wunsch,4.74
+Boot,4.52
+Denkmal,4.05
+Dirndl,3.5
+Dorf,4.74
+Geheimnis,4.37
+Grad,4.97
+Theater,4.72
+Unwetter,3.72
+Zimmermädchen,2.77
+Briefmarke,3.17
+Firma,5.0
+Fremdsprachensekretärin,1.18
+Kollegin,3.98
+Liste,4.96
+Tastatur,3.95
+Anhang,3.91
+Arbeitsplatz,4.14
+Bildschirm,4.08
+Ordner,3.83
+Rechner,4.14
+Computerprogramm,2.75
+Dokument,4.16
+Fax,3.68
+Faxgerät,2.34
+Sekretariat,3.37
+Hitze,4.33
+Temperatur,4.55
+Wettervorhersage,3.18
+Nebel,4.12
+Norden,4.65
+Osten,4.75
+Süden,4.57
+Westen,4.73
+Wind,4.69
+Schnee,4.45
+Gewitter,3.85
+Hundewetter,1.37
+Thermometer,3.35
+abreisen,3.0
+atmen,4.03
+aufbauen,4.21
+aufhören,4.52
+ausleihen,3.56
+beißen,3.73
+erleben,4.65
+erreichen,5.01
+fallen,4.95
+frieren,3.32
+halten,5.34
+hinaufsteigen,2.29
+hingehen,3.86
+klingen,4.21
+mieten,4.25
+mitfahren,3.39
+schieben,4.13
+schwitzen,3.77
+shoppen,3.7
+sinken,4.11
+stechen,3.82
+stehlen,3.83
+untergehen,3.63
+verlieren,4.8
+verstecken,4.23
+vorbeikommen,3.49
+wechseln,4.52
+zelten,3.48
+anklicken,3.31
+ausdrucken,3.78
+einschalten,3.83
+herunterladen,3.55
+laden (e.Programm laden),0.0
+löschen,4.38
+sich kümmern,4.54
+speichern,3.89
+tippen,3.76
+übersetzen,3.9
+weiterleiten,3.42
+blitzen,3.25
+donnern,2.94
+schneien,2.96
+stürmen,3.73
+wehen,3.67
+ähnlich,4.92
+ausländisch,2.43
+dumm,4.76
+frech,3.84
+froh,4.79
+geteilt,4.19
+herrlich,4.16
+höllisch,3.06
+lokal,4.2
+möglich,5.4
+nass,4.13
+schwierig,4.69
+stark,5.28
+stressig,3.47
+temporär,3.34
+verrückt,4.37
+ehrlich,4.9
+bewölkt,3.41
+kühl,3.93
+neblig,2.66
+schwül,2.99
+sonnig,3.35
+windig,3.12
+wolkig,2.71
+bloß = nur,4.84
+drin,4.88
+eigentlich,5.58
+genauso,4.96
+mehrmals,4.38
+meistens,4.64
+samstags,3.78
+total,4.92
+unbedingt,4.98
+wenigstens,4.98
+nachts,4.59
+anders,5.33
+außerdem,5.38
+weshalb,4.61
+wieso?,5.17
+bevor,5.19
+dass,6.69
+obwohl,5.18
+weil,5.95
+(Ich bin) einverstanden!,4.26
+ciao,3.39
+Zeit verbringen,4.41
+Arbeitslosigkeit,4.06
+Arbeitsmoral,2.76
+Armut,4.27
+Auswanderung,3.31
+Berufschance,0.0
+Bevölkerung,5.0
+Bevölkerungszahl,3.09
+Einwanderung,3.77
+Entfernung,4.37
+Erklärung,4.69
+Gastronomie,3.92
+Grafik,4.21
+Gruppenentscheidung,0.0
+Heimatstadt,3.86
+Integration,4.54
+Jobsuche,3.26
+Kleinstadt,3.83
+Kriminalität,4.0
+Krise,4.51
+Laune,4.28
+Lebensweise,3.83
+Menge,5.06
+Mentalität,3.7
+Mischung,4.41
+Regierung,5.23
+Rente,4.38
+Steuer,4.42
+Weiterbildung,4.18
+Zukunft,5.21
+Anteil,4.79
+Auswanderer,3.24
+Beginn,4.99
+Diplomat,3.42
+Einwanderer,3.82
+Einwohner,4.5
+Fortzug,1.38
+Gott,5.26
+Grund,5.37
+Interessierte,4.14
+Job,5.08
+Kollege,4.31
+Kommentar,4.71
+Kontakt,4.84
+Rentner,4.11
+Ruhestand,4.07
+Sand,4.37
+Schatten,4.5
+Universitätsabschluss,2.31
+Abenteuer,4.42
+Bundesamt,3.98
+Drittel,4.44
+Einkommen,4.36
+Gebäude,4.91
+Heimatland,3.74
+Interesse,5.02
+Klima /ata (s),2.88
+Mitgliedsland,2.36
+Motiv,4.29
+Nachtleben,3.14
+Reiseziel,3.35
+Stichwort,3.98
+Verständnis,4.61
+Vierteljahrhundert,2.91
+Ziel,5.18
+Zielland,2.54
+Zusammenleben,3.77
+auswandern,3.41
+bellen,3.61
+beschließen,3.79
+dazugehören,3.05
+diskutieren,4.4
+drängeln,3.06
+fühlen,4.82
+hassen,4.22
+heizen,3.55
+kündigen,3.96
+leiten,4.17
+rausbringen,3.12
+schließen,4.73
+sich ändern,4.92
+sich informieren,4.48
+sich sorgen,5.06
+sich trennen,4.33
+sich verlieben,3.72
+springen,4.26
+verändern,4.47
+versuchen,5.04
+wachsen,4.46
+weggehen,3.43
+zurückgehen,3.76
+aktuell,4.9
+allererste,3.19
+chaotisch,3.42
+charmant,3.62
+deutschsprachig,2.81
+eigen,3.88
+familienorientiert,1.39
+finanziell,4.22
+fremd,4.01
+gastfreundlich,2.78
+geduldig,3.73
+gemeinsam,5.1
+häufig,5.02
+hilfsbereit,3.36
+höflich,3.89
+knapp,4.93
+locker,4.45
+männlich,4.01
+maximal,4.47
+normal,4.77
+offen,4.99
+persönlich,4.82
+reisefreudig,1.17
+spontan,4.31
+sportlich,4.02
+üblich,4.38
+undiszipliniert,2.11
+unglücklich,4.05
+wahrscheinlich,5.12
+wertvoll,3.96
+wirtschaftlich,4.22
+außerhalb,4.84
+darum,5.2
+irgendwie,5.15
+öfter,4.51
+seither,4.22
+spätestens,4.55
+dafür,5.68
+daran,5.36
+wessen?,3.68
+"Akiko findet es schade, ..",2.23
+an zweiter Stelle,4.47
+aus beruflichen Gründen,4.01
+ein geplantes Reiseziel,2.96
+eine Erfahrung machen,4.92
+etwas gut /schön.. finden,5.12
+Glück haben,5.21
+"Ich habe (keine) Lust, ..",4.81
+im Moment,5.12
+im Vergleich,5.03
+jede Menge,4.86
+Kontakte knüpfen,3.55
+pro und contra,3.65
+Creme,3.71
+Ehe,4.9
+Ehescheidung,2.42
+Eifersucht,3.7
+Eigenschaft,4.01
+Erdbeere,3.02
+Figur,4.54
+Freundschaft,4.44
+Geliebte,3.93
+Gesundheit,4.68
+Liebe,5.48
+Locke,3.41
+Mitternacht,4.09
+Nichtraucherin,1.89
+Note,4.3
+Quizfrage,2.07
+Ruhe,4.89
+Singlebörse,2.56
+Taille,3.28
+Traumfrau,3.03
+Treue,4.14
+Anwalt,4.51
+Ärger,4.37
+Assistent,3.9
+Bart,4.17
+Charakter,4.6
+Haushalt,4.35
+Hochzeitsbrauch,1.53
+Honig,4.05
+Humor,4.48
+Ingenieur,4.07
+Kater,3.98
+Kinderwunsch,3.15
+Metzger,3.73
+Nachteil,4.08
+Nichtraucher,3.42
+Ozean,3.91
+Ratschlag,3.4
+Single,4.56
+Sonnenschein,4.0
+Sonnenschutzfaktor,1.29
+Streit,4.61
+Tarif,3.85
+Traum,4.72
+Traummann,2.85
+Traumpartner,2.18
+Tropfen,4.15
+Verstand,4.49
+Vorteil,4.63
+Vorwurf,4.28
+Ergebnis,4.99
+Kinn,3.6
+Quiz,3.63
+Singleleben,1.96
+Sonnenbaden,2.4
+Standesamt,3.31
+Verhalten,4.9
+Zeichen,4.88
+begründen,3.94
+bestehen,4.84
+erkennen,4.91
+fließen,4.04
+flirten,3.68
+herstellen,4.07
+integrieren,4.02
+los sein,5.22
+sich amüsieren,3.28
+sich erkälten,2.22
+sich leihen,3.75
+sich melden,4.67
+sich verhalten,4.89
+symbolisieren,3.13
+teilen,4.93
+verletzen,4.03
+verpassen,4.17
+weinen,4.32
+aktiv,4.89
+bisherig,1.52
+blaugrün,2.45
+blind,4.26
+blond,3.66
+einsam,3.97
+empfindlich,3.78
+gebildet,4.42
+geliehen,3.34
+hellblond,1.51
+humorvoll,3.3
+ideal,4.21
+klug,4.11
+kompliziert,4.21
+korrekt,4.34
+lieb,4.47
+lockig,2.31
+modisch,3.02
+offiziell,4.66
+pechschwarz,2.23
+schlank,3.84
+schmal,3.7
+schwarzgrau,1.98
+spitz,3.64
+strahlend,3.41
+stumm,3.69
+treu,4.15
+unbequem,3.43
+unzufrieden,3.88
+halbtags,2.78
+hierbei,4.61
+nebenan,3.99
+ob,5.84
+trotzdem,5.25
+die Kohle (hier: Geld),4.34
+am Ende,5.6
+An deiner Stelle würde ich..,4.81
+aus Leder,4.1
+Da war gar nichts!,5.36
+den Haushalt machen,4.34
+die Regel brechen er bricht,3.96
+die Regel brechen,4.23
+Du spinnst!,2.84
+einen Vorschlag machen,4.55
+getrennt lebend,3.55
+in jedem (auf jeden) Fall,4.9
+Was ist los?,5.23
+Änderung,4.5
+Anreise,3.65
+Armee,4.74
+Attacke,3.88
+Bedeutung,4.98
+Burg,4.38
+Diktatur,4.1
+Gegend,4.64
+Gegenoffensive,2.44
+Germanistik,3.55
+Großeltern (pl),3.47
+Hauptstadt,4.56
+Jugend,4.82
+Kaiserkrönung,2.41
+Kasse,4.28
+Kriegsverletzung,2.16
+Kugel,4.21
+Leistung,4.87
+Mauer,4.43
+Messestadt,2.49
+Nation,4.33
+Partei,5.14
+Pistole,3.88
+Prügelstrafe,2.31
+Rede,5.0
+Reformation,3.87
+Rekonstruktion,3.62
+Schreinerei,2.87
+Stadtmauer,3.31
+Statue,3.82
+Strafe,4.51
+Unterstützung,4.95
+Veränderung,4.36
+Verantwortung,4.74
+Vergangenheit,4.79
+Verletzung,4.32
+Verlobung,3.39
+Vermutung,4.05
+Wirtschaft,5.01
+Auslöser,3.83
+Außenminister,4.18
+Baubeginn,3.38
+Bundeskanzler,3.92
+Dorfbewohner,3.39
+Drogenabhängige,2.73
+Feldzug,3.46
+Gastarbeiter,3.27
+Getreidespeicher,2.13
+Großvater,4.07
+Handel,4.65
+Historiker,4.07
+Hitlergruß,3.02
+Hof,4.68
+Intellektuelle,3.66
+Kaiser,4.72
+Kampf,4.97
+König,5.02
+Krieg,5.17
+Kriegsgefangene,3.08
+Kurfürst,3.46
+Mitläufer,3.24
+Nationalsozialismus,4.05
+Nationalsozialist,2.72
+Oberbürgermeister,3.99
+Offiziersraum,0.0
+Respekt,4.62
+Rest,4.89
+Richter,4.8
+Rundfunk,3.98
+Soldat,4.15
+Staat,4.99
+Standort,4.53
+Teil,5.59
+Unfall,4.7
+Untergang,4.09
+Uropa,2.46
+Verlauf,4.59
+Weltkrieg,4.49
+Zwilling,3.29
+Autorenteam,2.3
+Ereignis,4.24
+Experiment,4.13
+Fräulein,3.9
+Fundstück,2.68
+Gerede,3.6
+Gewehr,3.74
+Imperium/ien,2.34
+Kaiserreich,3.51
+Kastell,2.88
+Kriegserlebnis,1.49
+Militär,4.35
+Mitglied,4.83
+Mittelalter,4.28
+Nachkriegsdeutschland,2.63
+Studienfach,2.82
+Wirtschaftswunder,2.97
+Anti-Baby-Pille,3.71
+Bewegung,4.9
+Bürgerrechtsbewegung,2.76
+Demonstration,4.09
+Droge,3.75
+Generation,4.67
+Hippiebewegung,1.54
+Hochschulreform,2.09
+Jugendrevolte,1.1
+Kommune,3.92
+Mitbestimmung,3.35
+Ohrfeige,3.32
+Opposition,4.37
+Ordnung,4.93
+Politologie,2.38
+Reform,4.27
+Revolte,3.2
+Revolution,4.55
+Rockmusik,3.31
+Aufklärung,4.46
+Unabhängigkeit,4.2
+Unruhe,3.76
+Zivilbevölkerung,3.39
+Aufstand,3.98
+Auszug,4.02
+Demokrat,3.37
+Demonstrant,2.95
+Führer,4.46
+Glaube,5.39
+Hippie,3.41
+Höhepunkt,4.26
+Hörsaal,3.28
+Kolonialismus,3.2
+Kommunarde,1.18
+Langhaarige,2.43
+Minirock,2.82
+Napalm-Angriff,2.9
+Professor,4.74
+Protest,4.29
+Rassismus,4.41
+Schwarze,4.73
+Slogan,3.7
+Studentenprotest,1.25
+Festival,4.48
+Haschisch,3.08
+Parlament,4.62
+Tabu,3.76
+ändern,4.93
+ansprechen,4.01
+aufnehmen,4.51
+auslösen,3.94
+auswählen,3.78
+bemerken,3.88
+besetzen,3.95
+besprechen,4.02
+bestimmen,4.38
+blühen,3.59
+entlangfahren,1.92
+entscheiden,4.91
+entstehen,4.76
+erobern,3.91
+eröffnen,4.12
+erziehen,3.67
+existieren,4.35
+formulieren,3.81
+gelten,4.8
+gestehen,3.77
+grüßen,4.05
+herrschen,3.87
+kapitulieren,2.93
+mitbekommen,4.09
+praktizieren,3.44
+protestieren,3.78
+rekonstruieren,3.35
+sich anpassen,4.06
+sich beruhigen,3.94
+sich durchsetzen,4.25
+sich unterhalten,4.41
+teilnehmen,4.32
+treffen,5.25
+überleben,4.35
+verlangen,4.57
+vertreiben,3.89
+verwandeln,3.98
+verwenden,4.63
+wagen,4.84
+zerfallen,3.28
+aufklären,3.78
+demonstrieren,4.04
+erschießen,3.77
+fordern,4.56
+führen,5.14
+kämpfen,4.74
+bestimmt,5.24
+damalig,1.71
+einzig,4.44
+freiwillig,4.4
+gekleidet,3.7
+germanisch,2.74
+gesellschaftlich,3.73
+getrennt,4.51
+heftig,4.34
+heilig,3.93
+informativ,3.44
+mittelalterlich,2.84
+musikalisch,3.88
+römisch,3.54
+schüchtern,3.8
+selbstständig,4.0
+sexuell,3.92
+vorläufig,3.88
+weltweit,4.78
+wild,4.5
+alleinerziehend,2.91
+autoritär,3.01
+demokratisch,3.83
+konservativ,3.69
+kritisch,4.37
+kurzhaarig,1.83
+volljährig,3.24
+bisher,5.26
+dagegen,5.14
+damals,5.29
+darüber,5.44
+etwa,5.62
+schließlich,5.23
+sowieso,4.67
+völlig,5.16
+vorher,5.03
+in der Nähe,5.03
+(k)eine Ahnung haben,4.64
+bis dahin,4.78
+Den kenne ich gar nicht.,4.89
+ein normales Leben führen,3.94
+eine Frage stellen,5.15
+geschafft haben,4.8
+glatt rasiert,3.46
+Regeln einhalten,3.73
+sich einig sein,4.27
+so genannt,4.93
+verlobt,3.4
+Agrarwissenschaft,1.79
+Anekdote,3.31
+Ausnahme,4.56
+Bisswunde,2.2
+Bürste,3.2
+Erlaubnis,4.12
+Erzählung,4.07
+Fahrstunde,2.62
+Feuerwehr,4.49
+Finanzkrise,3.62
+Freude,4.87
+Großmutter,3.98
+Hälfte,4.98
+Höhle,4.15
+Karte,4.85
+Kerze,3.69
+Kiste,3.98
+Landkarte,3.47
+Leckerei,2.41
+Mahlzeit,3.92
+Mittagspause,3.71
+Oberseite,3.35
+Operation,4.49
+Polizei,5.39
+Schere,3.78
+Tagesschau,3.8
+Tour,4.74
+Trage,4.23
+Versteigerung,3.4
+Absender,3.55
+Bauernhof,3.77
+Briefumschlag,2.82
+Deutschunterricht,3.27
+Empfang,4.26
+Geiz,3.12
+Gewinn,4.63
+Hofladen,2.73
+Kinofilm,3.42
+Krankenwagen,3.5
+Laden,4.84
+Lärm,4.12
+Notarzt,3.5
+Notruf,3.76
+Porzellanladen,2.29
+Rettungsdienst,3.6
+Sanitäter,3.53
+Schreck,3.68
+Schutz,4.84
+Titel,5.08
+Unterschied,4.84
+Vegetarier,3.62
+Blut,4.73
+Feld,4.63
+Fundbüro,2.77
+Herz,5.03
+Kosmetikprodukt,1.17
+Loch,4.43
+Ordnungsamt,3.45
+Praktikum,4.03
+Spielzeug,4.13
+Sprichwort,3.64
+Eule,3.5
+Haut,4.79
+Henne,3.38
+Melkanlage (n),1.08
+Mücke,3.36
+Ratte,3.52
+Sau,4.14
+Schildkröte,3.42
+Schuppe,2.39
+Taube,3.69
+Vogelspinne,2.41
+Weide,3.61
+Frosch,3.76
+Fuchs,4.21
+Gaul,3.15
+Gorilla,3.29
+Hamster,3.37
+Hase,3.8
+Papagei,3.09
+Pelz,3.47
+Pfau,3.15
+Pfeilgiftfrosch,1.02
+Pinguin,3.32
+Schimpanse,2.56
+Schnabel,3.64
+Schweif,2.96
+Spatz,3.22
+Stall,3.91
+Tierversuch,2.49
+Tiger,4.03
+Chamäleon,2.87
+Chinchilla,2.31
+Fell,3.89
+Ferkel,3.29
+Futter,3.99
+Hängebauchschwein,1.52
+Haustier,3.6
+Huhn,3.79
+Kaninchen,3.94
+Krokodil,3.33
+Lieblingstier,2.37
+Maul,4.23
+Meerschweinchen,3.32
+Nagetier,2.39
+Nashorn,2.99
+Schaf,3.73
+Schwein,4.11
+Spatzenhirn,1.6
+Tierheim,3.7
+anmelden,4.23
+anzünden,3.63
+ausmisten,2.9
+ausschneiden,2.84
+behalten,4.62
+benötigen,4.16
+beobachten,4.5
+besorgen,4.08
+binden,4.02
+bitten,4.51
+bluten,3.37
+da sein,6.04
+drehen,4.53
+einsammeln,3.33
+entgegnen,2.79
+feststellen,4.33
+flehen,2.98
+füttern,3.75
+gebrauchen,4.18
+herkommen,3.75
+klopfen,3.68
+melken,3.23
+nennen,4.91
+planen,4.35
+rauskommen,3.6
+riechen,3.86
+säubern,3.35
+schreien,4.2
+sich bewegen,4.63
+sich bücken,3.11
+sich hinlegen,3.51
+sich hinstellen,3.35
+sich legen,4.83
+sichern,4.46
+stillhalten,2.74
+umfallen,3.34
+verbinden,4.32
+vermuten,4.15
+versorgen,4.07
+wegjagen,1.82
+winken,3.52
+ziehen,5.05
+zurückkehren,4.11
+zusammenbinden,2.16
+brüllen,3.58
+fressen,4.13
+grunzen,2.73
+hoppeln,2.02
+krabbeln,2.97
+kriechen,3.45
+miauen,2.39
+muhen,2.17
+quaken,2.23
+saufen,3.84
+wiehern,2.41
+zwitschern,3.11
+angenehm,4.28
+anstrengend,4.08
+beschäftigt,4.8
+durchschnittlich,4.26
+erwachsen,4.11
+familiär,3.03
+fett,4.43
+geschenkt,4.3
+indirekt,4.03
+intelligent,3.91
+kraftvoll,3.3
+neugierig,4.15
+nützlich,4.12
+ungewöhnlich,4.21
+unhöflich,3.5
+unnötig,4.17
+verbunden(er Hand),4.69
+hierher,4.15
+wozu?,4.43
+wohl,5.73
+trotz + G,4.8
+während + G,4.97
+wegen + G,4.96
+Angst haben vor +D,5.01
+den Schnabel/das Maul halten,3.53
+Die Operation verläuft gut.,3.96
+die praktische Seite,4.23
+ein Tier halten,4.53
+eine Prüfung bestehen,4.42
+hin und her,5.03
+nach einer Weile,4.42
+ohnmächtig umfallen,3.05
+verrückt sein,4.37
+Vorsicht!,4.39
